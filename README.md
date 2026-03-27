@@ -1,44 +1,57 @@
- 📊 Anime Dataset Feature Extraction using Pandas
+## 📊 ANIME DATASET FEATURE EXTRACTION USING PANDAS
 
-This project focuses on feature extraction and data analysis using Python’s Pandas library on a structured anime dataset. The objective is to explore the dataset, engineer meaningful features, and answer key analytical questions through efficient data manipulation techniques.
+---
 
-The dataset contains information about various anime titles, including attributes such as scores, episode counts, and time-related data. Using Pandas, the project demonstrates how raw data can be transformed into more insightful and analysis-ready formats.
+## 📌 PROJECT DESCRIPTION
 
-🔹 Key Tasks Performed
+This project focuses on feature extraction and data analysis using **Python’s Pandas library** on a structured anime dataset.
 
-Created a new column for episode count to standardize and simplify episode-related analysis.
+The objective is to explore the dataset, engineer meaningful features, and extract insights by solving analytical problems using efficient data manipulation techniques.
 
-Extracted and engineered a timestamp column to make time-based data more usable and consistent.
+The dataset includes information about anime titles such as scores, episode counts, and time-related attributes, which are transformed into analysis-ready formats.
 
-Identified the anime with the highest score in the dataset.
+---
 
-Generated a list of the top 5 highest-scoring anime based on user ratings.
+## 📂 DATASET OVERVIEW
 
-Determined the anime with the highest episode count.
+- **Data Type:** Structured Tabular Data  
+- **Domain:** Anime / Entertainment Data  
 
-Extracted the top 5 anime with the maximum number of episodes.
+The dataset contains attributes like ratings, episode counts, and timestamps for various anime titles.
 
-Analyzed episode trends to find the longest-running anime in the dataset.
+---
 
-🔹 Skills & Concepts Used
+## 🔍 KEY TASKS PERFORMED
 
-Data cleaning and preprocessing
+- Created a new column for episode count to standardize analysis  
+- Engineered timestamp data for better time-based insights  
+- Identified the highest-scoring anime  
+- Extracted top 5 anime based on user ratings  
+- Determined anime with the highest episode count  
+- Found top 5 anime with maximum episodes  
+- Analyzed trends to identify longest-running anime  
 
-Feature engineering with Pandas
+---
 
-Sorting, filtering, and aggregation
+## 🛠️ TOOLS & TECHNOLOGIES USED
 
-Exploratory data analysis (EDA)
+- **Python**  
+- **Pandas** – Data Manipulation & Feature Engineering  
+- **Jupyter Notebook** – Analysis & Execution  
 
-Handling numeric and categorical data
+---
 
-🔹 Tools & Technologies
+## 📌 KEY CONCEPTS USED
 
-Python
+- Data Cleaning & Preprocessing  
+- Feature Engineering  
+- Sorting, Filtering & Aggregation  
+- Exploratory Data Analysis (EDA)  
+- Handling Numeric & Categorical Data  
 
-Pandas
+---
 
-Jupyter Notebook (optional, if used)
+## 🎯 PROJECT VALUE
 
-This project serves as a hands-on demonstration of Pandas for real-world data analysis, making it useful for beginners looking to strengthen their data manipulation skills as well as for showcasing fundamental data analytics capabilities in a portfolio.
+This project demonstrates how raw data can be transformed into meaningful insights using Pandas. It serves as a strong foundation for beginners in data analytics and showcases essential data manipulation skills for portfolio projects.or showcasing fundamental data analytics capabilities in a portfolio.
 
